@@ -19,11 +19,6 @@
 
 <div align="center">
 
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Iosevka&color=6C63FF&width=900&size=22&center=true&lines=Estudante+de+Sistemas+de+Informação;Focado+em+Desenvolvimento+Back-end;Java+%7C+Spring+Boot+%7C+PostgreSQL;Construindo+projetos+e+aprendendo+todos+os+dias"
-    alt="Typing SVG"
-  />
-
 </div>
 
 <br>
