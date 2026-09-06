@@ -168,10 +168,6 @@ Plataforma universitária desenvolvida para centralizar informações acadêmica
     height="165"
   />
 
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Breno-401&layout=compact&theme=tokyonight&hide_border=true"
-    height="165"
-  />
 
 </div>
 
@@ -179,10 +175,6 @@ Plataforma universitária desenvolvida para centralizar informações acadêmica
 
 <div align="center">
 
-  <img
-    src="https://streak-stats.demolab.com?user=Breno-401&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
 
 </div>
 
