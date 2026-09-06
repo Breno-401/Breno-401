@@ -163,24 +163,18 @@ Plataforma universitária desenvolvida para centralizar informações acadêmica
 
 <div align="center">
 
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Breno-401&show_icons=true&theme=tokyonight&hide_border=true"
-    height="165"
-  />
-
-
 </div>
-
-<br>
 
 <div align="center">
 
+  <samp>
+    Obrigado pela visita 👨‍💻
+    <br>
+    Confira meus repositórios e acompanhe minha evolução.
+  </samp>
 
-</div>
-
-<br>
-
-<div align="center">
+  <br>
+  <br>
 
   <img
     src="https://komarev.com/ghpvc/?username=Breno-401&style=flat-square&color=6C63FF"
@@ -188,5 +182,7 @@ Plataforma universitária desenvolvida para centralizar informações acadêmica
   />
 
 </div>
+
+<br>
 
 <br>
