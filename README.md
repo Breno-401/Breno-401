@@ -1,188 +1,108 @@
-<br>
+# Breno Clemente Pereira
 
-<div align="center">
-  <img width="32%" src="https://github.com/hak553/photoToProfile/blob/main/Programming%20Computer.svg" alt="Developer Laptop">
-</div>
+Estudante de **Sistemas de Informação**, com foco em **desenvolvimento back-end e Engenharia de Software**.
 
-<div align="center">
+Atualmente estudo e desenvolvo projetos com **Java, Spring Boot, PostgreSQL e APIs REST**, além de trabalhar com desenvolvimento web, bancos de dados e serviços em nuvem.
 
-  <b>`< SOFTWARE DEVELOPMENT />`</b>
+## Sobre mim
 
-  <samp>
-    <br>
-    Olá! Eu sou <b>Breno Clemente Pereira</b> 👋
-  </samp>
+* Estudante de **Sistemas de Informação na UniSales**
+* Foco atual em **Java e Spring Boot**
+* Interesse em **back-end, arquitetura de software, APIs e bancos de dados**
+* Experiência com desenvolvimento web utilizando **JavaScript, HTML e CSS**
+* Experiência com **PostgreSQL e Supabase**
+* Buscando evoluir continuamente em fundamentos de Engenharia de Software e boas práticas de desenvolvimento
 
-</div>
+## Projetos
 
-<br>
+### UniCheck
 
-<div align="center">
+[Ver repositório](https://github.com/Breno-401/unicheck)
 
-</div>
+Plataforma universitária criada para centralizar informações acadêmicas e facilitar a jornada do estudante.
 
-<br>
+Entre as funcionalidades desenvolvidas estão:
 
-<div align="center">
+* Autenticação de usuários
+* Perfis individuais
+* Checklists acadêmicos
+* Guias de plataformas institucionais
+* Manual do aluno
+* Notificações
+* Histórico de atividades
+* Sincronização de progresso
 
-  <img src="https://img.shields.io/badge/Breno--401-black?style=flat-square&logo=github&logoColor=white" />
+**Tecnologias:** JavaScript, HTML, CSS, Supabase e PostgreSQL
 
-</div>
+O projeto foi reconhecido como **Projeto Destaque** na Mostra de PIE da UniSales.
 
-<br>
+## Desenvolvimento Back-end
 
----
+Atualmente estou desenvolvendo projetos e aprofundando meus conhecimentos em:
 
-## 👨‍💻 Sobre mim
+* Java
+* Spring Boot
+* Spring Security
+* Spring Data JPA
+* Hibernate
+* PostgreSQL
+* APIs REST
+* Maven
+* Docker
+* Git
 
-<samp>
+Meus estudos também envolvem:
 
-🎓 Estudante de **Sistemas de Informação** na UniSales.
+* Arquitetura em camadas
+* Autenticação e autorização
+* Validação de dados
+* Tratamento de exceções
+* Modelagem de banco de dados
+* Design de APIs
+* Testes automatizados
+* Clean Code
+* Arquitetura de Software
 
-💻 Atualmente aprofundando meus conhecimentos em **Java, Spring Boot, PostgreSQL e desenvolvimento Back-end**.
+## Tecnologias
 
-🚀 Desenvolvedor do **UniCheck**, plataforma criada para melhorar a experiência acadêmica de universitários, utilizando tecnologias web e Supabase.
+### Back-end
 
-🏆 Participante de hackathons e projetos de inovação, com experiências premiadas no **Hack27 Base27** e **Hack do Bem**.
+`Java` `Spring Boot` `Spring Security` `Spring Data JPA` `Hibernate` `REST APIs`
 
-🎨 Também tenho experiência com **prototipação de interfaces no Figma**, desenvolvimento web e construção de MVPs.
+### Banco de Dados e Serviços
 
-📚 Buscando evoluir constantemente em **Engenharia de Software, Arquitetura, APIs REST, Banco de Dados e boas práticas de desenvolvimento**.
+`PostgreSQL` `Supabase`
 
-</samp>
+### Web
 
-<br>
+`JavaScript` `HTML` `CSS`
 
----
+### Ferramentas
 
-## 🛠️ Tecnologias
+`Git` `GitHub` `Maven` `Docker` `Postman` `IntelliJ IDEA` `VS Code`
 
-<div align="center" style="display: inline_block">
+## Destaques
 
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Java-Dark.svg" title="Java">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Spring-Dark.svg" title="Spring Boot">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/PostgreSQL-Dark.svg" title="PostgreSQL">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Supabase-Dark.svg" title="Supabase">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/JavaScript.svg" title="JavaScript">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/HTML.svg" title="HTML">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/CSS.svg" title="CSS">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Git.svg" title="Git">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Github-Dark.svg" title="GitHub">
-  &nbsp;
-  <img width="45" src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Figma-Dark.svg" title="Figma">
+* **1º lugar no Hack27 Base27**
+* **Prêmio de Ideia Mais Inovadora no Hack27 Base27**
+* **1º lugar no Hack do Bem**
+* **Melhor Pitch no Hack do Bem**
+* **Projeto Destaque com o UniCheck**
 
-</div>
+Essas experiências envolveram desenvolvimento de soluções, prototipação, discussões técnicas, pensamento de produto e trabalho em equipe.
 
-<br>
+## Atualmente estudando
 
----
+* Java e Programação Orientada a Objetos
+* Spring Boot e ecossistema Spring
+* Desenvolvimento de APIs REST
+* PostgreSQL
+* Estruturas de Dados e Algoritmos
+* Arquitetura de Software
+* Boas práticas de desenvolvimento back-end
+* Testes automatizados
 
-## 🚀 Projetos em destaque
+## Contato
 
-<div align="center">
-
-### 🎓 UniCheck
-
-</div>
-
-<samp>
-
-Plataforma universitária desenvolvida para centralizar informações acadêmicas e facilitar a jornada do estudante.
-
-**Principais recursos:**
-- Checklists acadêmicos
-- Guias de plataformas institucionais
-- Manual do aluno
-- Sistema de autenticação
-- Perfil de usuário
-- Progresso individual sincronizado
-- Notificações e atividades
-- Integração com Supabase
-
-**Tecnologias:** HTML • CSS • JavaScript • Supabase • PostgreSQL • Figma
-
-🔗 [Acessar repositório](https://github.com/Breno-401/unicheck)
-
-</samp>
-
-<br>
-
----
-
-## 📚 Atualmente estudando
-
-<div align="center">
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-000000?style=for-the-badge&logo=fastapi&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
-
-<br>
-
----
-
-<details align="center">
-
-  <summary>
-    <samp>
-      <b>📫 Contato & mais informações</b>
-    </samp>
-  </summary>
-
-<br>
-
-<div align="center">
-
-  <a href="https://www.linkedin.com/in/breno-clemente-795347234/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-
-  <a href="https://github.com/Breno-401">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-
-</div>
-
-<br>
-
-</details>
-
----
-
-<div align="center">
-
-</div>
-
-<div align="center">
-
-  <samp>
-    Obrigado pela visita 👨‍💻
-    <br>
-    Confira meus repositórios e acompanhe minha evolução.
-  </samp>
-
-  <br>
-  <br>
-
-  <img
-    src="https://komarev.com/ghpvc/?username=Breno-401&style=flat-square&color=6C63FF"
-    alt="Profile Views"
-  />
-
-</div>
-
-<br>
-
-<br>
+* [LinkedIn](https://www.linkedin.com/in/breno-clemente-795347234/)
+* [GitHub](https://github.com/Breno-401)
