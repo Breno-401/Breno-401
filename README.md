@@ -1,7 +1,7 @@
 <div align="center">
   <img src="./assets/banner-flor-vermelha.svg" alt="Breno Clemente Pereira | Back-end Development, Software Engineering e Cloud Computing" width="100%" />
 
-  <br/><br/>
+  <br/>
 
   <a href="https://www.linkedin.com/in/breno-clemente-795347234/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logoColor=white" /></a>
   <a href="https://github.com/Breno-401?tab=repositories"><img alt="Projetos" src="https://img.shields.io/badge/Projetos-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" /></a>
@@ -80,9 +80,3 @@ Liderança de uma comunidade universitária dedicada ao aprendizado, à colabora
 
 [![Conheça a comunidade](https://img.shields.io/badge/Conhe%C3%A7a_a_comunidade-FF9900?style=for-the-badge&logoColor=black)](https://www.meetup.com/aws-student-builder-group-at-salesian-university-center/)
 
-## GitHub Stats
-
-<div align="center">
-  <img alt="Estatísticas do GitHub" height="165" src="https://github-readme-stats.vercel.app/api?username=Breno-401&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true&amp;rank_icon=github" />
-  <img alt="Linguagens mais utilizadas" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Breno-401&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" />
-</div>
