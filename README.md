@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner-flor-vermelha.svg" alt="Breno Clemente Pereira | Back-end Development, Software Engineering e Cloud Computing" width="100%" />
+  <img src="./assets/banner-flor-vermelha.svg?v=3" alt="Breno Clemente Pereira | Back-end Development, Software Engineering e Cloud Computing" width="100%" />
 
   <br/>
 
