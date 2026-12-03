@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="350" viewBox="0 0 1200 350" role="img" aria-labelledby="title desc">
+<title id="title">Breno Clemente Pereira</title><desc id="desc">Banner de perfil com lírios-aranha vermelhos, fundo escuro e tipografia clara.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#09090b"/><stop offset="1" stop-color="#201014"/></linearGradient>
+  <radialGradient id="glow"><stop stop-color="#a30d22" stop-opacity=".24"/><stop offset="1" stop-color="#a30d22" stop-opacity="0"/></radialGradient>
+  <linearGradient id="petal" x1="0" x2="1" y1="1" y2="0"><stop stop-color="#660914"/><stop offset=".55" stop-color="#dc2638"/><stop offset="1" stop-color="#ff5360"/></linearGradient>
+  <linearGradient id="stem" x2="1" y2="1"><stop stop-color="#ae3037"/><stop offset="1" stop-color="#350c16"/></linearGradient>
+  <g id="petals">
+    <path d="M0 0 C-25 -13 -38 -23 -48 -50 C-56 -75 -79 -75 -88 -58 C-97 -40 -77 -28 -66 -37 C-59 -44 -67 -49 -72 -43" fill="none" stroke="url(#petal)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C-22 -24 -18 -48 -24 -75 C-31 -99 -57 -107 -63 -85 C-67 -72 -51 -66 -47 -77" fill="none" stroke="url(#petal)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C2 -29 17 -52 9 -81 C4 -103 -19 -110 -20 -92 C-20 -78 -7 -74 -3 -85" fill="none" stroke="url(#petal)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C19 -29 49 -38 52 -65 C56 -90 32 -99 25 -82 C20 -70 31 -61 39 -72" fill="none" stroke="url(#petal)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C31 -14 64 -13 79 -37 C94 -60 78 -79 64 -67 C54 -58 60 -45 70 -50" fill="none" stroke="url(#petal)" stroke-width="5" stroke-linecap="round"/>
+    <path d="M0 0 C29 7 61 15 84 0 C103 -12 101 -33 85 -34 C73 -35 67 -23 77 -17" fill="none" stroke="url(#petal)" stroke-width="4" stroke-linecap="round"/>
+    <path d="M0 0 C-30 10 -61 8 -81 -8 C-101 -25 -97 -43 -83 -42 C-71 -41 -69 -28 -79 -25" fill="none" stroke="url(#petal)" stroke-width="4" stroke-linecap="round"/>
+    <g fill="none" stroke="#ec3c4a" stroke-width="1.25" stroke-linecap="round" opacity=".94">
+      <path d="M0 0 Q-94 -21 -107 -93 M0 0 Q-83 -59 -74 -119 M0 0 Q-58 -85 -42 -130 M0 0 Q-26 -100 -5 -129 M0 0 Q14 -93 43 -124 M0 0 Q56 -83 84 -107 M0 0 Q89 -59 111 -77 M0 0 Q105 -20 122 -45 M0 0 Q-106 -5 -121 -53"/>
+    </g>
+    <g fill="#ff6972"><ellipse cx="-107" cy="-93" rx="2.5" ry="4"/><ellipse cx="-74" cy="-119" rx="2.5" ry="4"/><ellipse cx="-42" cy="-130" rx="2.5" ry="4"/><ellipse cx="-5" cy="-129" rx="2.5" ry="4"/><ellipse cx="43" cy="-124" rx="2.5" ry="4"/><ellipse cx="84" cy="-107" rx="2.5" ry="4"/><ellipse cx="111" cy="-77" rx="2.5" ry="4"/><ellipse cx="122" cy="-45" rx="2.5" ry="4"/><ellipse cx="-121" cy="-53" rx="2.5" ry="4"/></g>
+    <ellipse rx="10" ry="4" fill="#d83642"/>
+  </g>
+  <clipPath id="clip"><rect width="1200" height="350" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="350" fill="url(#bg)"/>
+  <ellipse cx="985" cy="190" rx="360" ry="255" fill="url(#glow)"/>
+  <path d="M800 350 C800 294 813 240 832 184 M955 350 C947 285 935 242 938 209 M1094 350 C1100 278 1081 204 1069 146" stroke="url(#stem)" stroke-width="4" fill="none"/>
+  <g opacity=".48" transform="translate(832 184) rotate(-17) scale(.77)"><use href="#petals"/></g>
+  <g transform="translate(938 209) rotate(10) scale(.91)"><use href="#petals"/></g>
+  <g transform="translate(1069 146) rotate(-7) scale(.86)"><use href="#petals"/></g>
+  <rect x="56" y="55" width="30" height="3" rx="1.5" fill="#e44550"/>
+  <text x="56" y="87" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#ed8c94">OLÁ, EU SOU O BRENO</text>
+  <text x="53" y="150" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="49" letter-spacing="-1.5" fill="#f5f5f5">Breno Clemente</text>
+  <text x="53" y="208" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="49" letter-spacing="-1.5" fill="#f04a55">Pereira.</text>
+  <text x="56" y="254" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d4cbd0">Back-end Development · Software Engineering</text>
+  <text x="56" y="281" font-family="Arial, Helvetica, sans-serif" font-size="19" fill="#d4cbd0">Cloud Computing</text>
+  <text x="56" y="319" font-family="Arial, Helvetica, sans-serif" font-size="13" letter-spacing="1.4" fill="#a69da4">SISTEMAS DE INFORMAÇÃO  /  UNISALES  /  VITÓRIA, ES</text>
+</g>
+<rect x=".5" y=".5" width="1199" height="349" rx="18" fill="none" stroke="#553038"/>
+</svg>
